@@ -8,7 +8,7 @@
     html{scroll-behavior:smooth;scroll-padding-top:84px}
     body{font-family:Montserrat,Arial,sans-serif;background:var(--black);color:var(--white);line-height:1.6;overflow-x:hidden}
     a{color:inherit}
-    img{display:block;max-width:100%}
+    img{display:block;max-width:100%;height:auto}
     .wrap{width:min(var(--max),calc(100% - 36px));margin:auto}
     .display,h1,h2,h3,.eyebrow,.price,.btn,.step-number{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px}
     .topline{height:5px;background:var(--red)}
@@ -39,8 +39,8 @@
     .btn-red:hover{background:#ff252d;transform:translateY(-2px)}
     .btn-outline{border-color:#777;color:#fff;background:rgba(0,0,0,.35)}
     .btn-outline:hover{border-color:var(--red);color:#fff}
-    .hero-logo{width:min(100%,460px);justify-self:end}
-    .hero-logo img{width:100%;border:3px solid var(--red);outline:5px solid rgba(0,0,0,.7);background:#080808}
+    .hero-logo{width:min(100%,460px);justify-self:end;align-self:center}
+    .hero-logo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border:3px solid var(--red);outline:5px solid rgba(0,0,0,.7);background:#080808}
     .trust{background:#101010;border-bottom:1px solid #292929}
     .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:19px 0}
     .trust-item{display:flex;align-items:center;justify-content:center;gap:10px;text-align:left;font-size:12px;font-weight:800;text-transform:uppercase}
@@ -109,7 +109,7 @@
     .reveal.visible{opacity:1;transform:none}
     @media(max-width:760px){
       .nav{min-height:66px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px;background:#090909;border-bottom:1px solid #333;flex-direction:column;align-items:stretch;gap:15px}.nav-links.open{display:flex}.nav-links a{padding:7px}
-      .hero-inner{grid-template-columns:1fr;min-height:auto;padding:58px 0 45px}.hero-copy{text-align:center;margin:auto}.hero-copy>p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.hero-logo{justify-self:center;width:min(90%,390px);margin-top:24px}
+      .hero-inner{grid-template-columns:1fr;min-height:auto;padding:58px 0 45px}.hero-copy{text-align:center;margin:auto}.hero-copy>p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.hero-logo{justify-self:center;align-self:center;width:min(90%,390px);margin-top:24px}
       .trust-grid{grid-template-columns:1fr;gap:13px}.trust-item{justify-content:flex-start;width:min(290px,100%);margin:auto}
       section{padding:58px 0}.steps-grid,.price-grid,.reviews{grid-template-columns:1fr}.step{padding:22px}.price-card h3,.price-card p{min-height:0}.benefits{grid-template-columns:1fr}.slide{height:300px}
     }
@@ -260,7 +260,6 @@
 
   <a class="float-wa" target="_blank" rel="noopener" aria-label="Conversar com a Vision Car pelo WhatsApp" href="https://wa.me/5544997022672?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Vision%20Car.">✆</a>
 
-  
 <script>
 (function () {
   // Menu mobile
